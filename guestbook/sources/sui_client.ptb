@@ -1,0 +1,5 @@
+sui client ptb   
+--gas-budget 10000000   
+--move-call 0xf81d4eaed6b26c4aa306c4ed48462c909303c18a49c1cdba9fd33736d8620b00::guestbook::create_message '"Hello from PTB!"'   
+--assign msg   
+--move-call 0xf81d4eaed6b26c4aa306c4ed48462c909303c18a49c1cdba9fd33736d8620b00::guestbook::add_message @0xeef3c05b3f759ac5a72e1e3aa8101e834eb138e36b82dea26b916b247febd220 msg
